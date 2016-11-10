@@ -8,16 +8,21 @@ Posebne stranice sa opisom razlicitih API-a:
 
 
 Podaci koje daje drzava:
+
 [http://data.gov.rs/](data.gov.rs)
 
 Evropski portal sa podacima:
+
 [https://www.europeandataportal.eu/](europeandataportal.eu)
 
 
 Generator dummy podataka*: 
+
 [http://www.json-generator.com/](json-generator.com)
 
 
-*mozete simulirati podatke koji trenutno nisu otvoreni ili su nedostupni. Alternativa je da scrapujete podatke
+*mozete simulirati podatke koji trenutno nisu otvoreni ili su nedostupni. 
+
+Alternativa je da scrapujete podatke
 
 http://noodlejs.com/
