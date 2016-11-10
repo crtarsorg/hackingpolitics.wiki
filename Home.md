@@ -1,6 +1,7 @@
 Welcome to the hackingpolitics wiki!
 
 Posebne stranice sa opisom razlicitih API-a:
+
 [izborni podaci](./datacentar) 
 
 [otvoreni parlament](./otvoreniparlament) - podaci o skupstinama, sednicama, transkriptima
