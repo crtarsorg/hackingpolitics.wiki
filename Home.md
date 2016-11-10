@@ -16,4 +16,4 @@ Generator dummy podataka*:
 [http://www.json-generator.com/](json-generator.com)
 
 
-* mozete simulirati podatke koji trenutno nisu otvoreni ili su nedostupni. Alternativa je da scapujete podatke
+*mozete simulirati podatke koji trenutno nisu otvoreni ili su nedostupni. Alternativa je da scapujete podatke
